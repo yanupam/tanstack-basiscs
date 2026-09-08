@@ -1,11 +1,11 @@
 export type Todo = {
-  userId: number;
-  id: number;
-  title: string;
-  completed: boolean;
-};
+  userId: number
+  id: number
+  title: string
+  completed: boolean
+}
 
 export type TodosPage = {
-  todos: Todo[];
-  total: number;
-};
+  todos: Todo[]
+  total: number
+}

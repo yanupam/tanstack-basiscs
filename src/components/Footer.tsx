@@ -3,7 +3,7 @@ const Footer = () => {
     <footer>
       <p>&copy; TanStack Playground</p>
     </footer>
-  );
-};
+  )
+}
 
-export default Footer;
+export default Footer
