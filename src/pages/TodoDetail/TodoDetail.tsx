@@ -1,5 +1,5 @@
 import { useNavigate, useParams } from 'react-router-dom'
-import { useTodo, useUpdateTodo } from '../services/todos'
+import { useTodo, useUpdateTodo } from '../../services/todos'
 
 const TodoDetail = () => {
   const { id } = useParams()

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { interviewQuestions } from '../interviewQuestions'
+import { interviewQuestions } from '../../interviewQuestions'
 import styles from './Home.module.scss'
 
 const Home = () => {
