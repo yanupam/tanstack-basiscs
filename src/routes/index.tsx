@@ -4,6 +4,9 @@ import Home from '../pages/Home'
 import FetchOld from '../pages/FetchOld'
 import FetchRq from '../pages/FetchRq'
 import TodoDetail from '../pages/TodoDetail'
+import Otp from '../pages/Otp'
+import Stopwatch from '../pages/Stopwatch'
+import Timer from '../pages/Timer'
 
 export const router = createBrowserRouter([
   {
@@ -28,6 +31,15 @@ export const router = createBrowserRouter([
       },
       {
         path: '/otp',
+        element: <Otp />,
+      },
+      {
+        path: '/stopwatch',
+        element: <Stopwatch />,
+      },
+      {
+        path: '/timer',
+        element: <Timer />,
       },
     ],
   },

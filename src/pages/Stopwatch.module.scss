@@ -1,0 +1,63 @@
+$primary: #4f46e5;
+
+.page {
+  max-width: 360px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.clock {
+  font-size: 3rem;
+  font-variant-numeric: tabular-nums;
+  font-family: monospace;
+  margin: 1rem 0;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.button {
+  padding: 0.5rem 1.25rem;
+  font-size: 0.95rem;
+  border: none;
+  border-radius: 8px;
+  background: $primary;
+  color: #fff;
+  cursor: pointer;
+
+  &:disabled {
+    background: #a5a5a5;
+    cursor: not-allowed;
+  }
+}
+
+.buttonSecondary {
+  background: #eee;
+  color: #333;
+
+  &:disabled {
+    color: #999;
+  }
+}
+
+.laps {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  max-height: 220px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.lap {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0.5rem;
+  border-bottom: 1px solid #eee;
+  font-family: monospace;
+  font-size: 0.9rem;
+}

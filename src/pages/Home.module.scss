@@ -1,0 +1,36 @@
+.home {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  display: block;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease;
+
+  &:hover {
+    border-color: #4f46e5;
+  }
+}
+
+.cardLabel {
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.cardDescription {
+  font-size: 0.85rem;
+  color: #666;
+}
