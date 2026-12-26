@@ -20,4 +20,15 @@ export const interviewQuestions: InterviewQuestion[] = [
     label: 'Timer',
     description: 'Countdown timer with start / pause / reset',
   },
+  {
+    path: '/broadcast',
+    label: 'BroadcastChannel',
+    description: 'Open a worker tab; finishing it closes the tab and updates this one',
+  },
+  {
+    path: '/editors',
+    label: 'Editor Launcher',
+    description:
+      'Config-driven external editors: redirect / postMessage launch, results into a cart',
+  },
 ]

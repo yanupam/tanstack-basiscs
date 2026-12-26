@@ -7,6 +7,11 @@ import TodoDetail from '../pages/TodoDetail'
 import Otp from '../pages/Otp'
 import Stopwatch from '../pages/Stopwatch'
 import Timer from '../pages/Timer'
+import Broadcast from '../pages/Broadcast'
+import BroadcastWorker from '../pages/BroadcastWorker'
+import Editors from '../pages/Editors'
+import EditorReturn from '../pages/EditorReturn'
+import MockEditor from '../pages/MockEditor'
 
 export const router = createBrowserRouter([
   {
@@ -40,6 +45,26 @@ export const router = createBrowserRouter([
       {
         path: '/timer',
         element: <Timer />,
+      },
+      {
+        path: '/broadcast',
+        element: <Broadcast />,
+      },
+      {
+        path: '/broadcast/worker',
+        element: <BroadcastWorker />,
+      },
+      {
+        path: '/editors',
+        element: <Editors />,
+      },
+      {
+        path: '/editors/return',
+        element: <EditorReturn />,
+      },
+      {
+        path: '/mock-editor/:editorId',
+        element: <MockEditor />,
       },
     ],
   },
